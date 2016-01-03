@@ -1,1 +1,1 @@
-![Unity Debug Example](https://github.com/RelentlessEntertainment/UnityDebug/images/UnityDebug.png)
+![Unity Debug Example](https://github.com/RelentlessEntertainment/UnityDebug/blob/master/images/UnityDebug.png)
